@@ -1,0 +1,50 @@
+[
+  {
+    "scenario": "Matches",
+    "request": {
+      "action": "filter",
+      "items": [
+        {
+          "name": "Salmon"
+        },
+        {
+          "name": "Rice"
+        },
+        {
+          "name": "Salsa"
+        }
+      ],
+      "field": "name",
+      "query": "sal"
+    }
+  },
+  {
+    "scenario": "Case-insensitive",
+    "request": {
+      "action": "filter",
+      "items": [
+        {
+          "name": "ALPHA"
+        }
+      ],
+      "field": "name",
+      "query": "alpha"
+    }
+  },
+  {
+    "scenario": "No matches",
+    "request": {
+      "action": "filter",
+      "items": [
+        {
+          "name": "A"
+        },
+        {
+          "name": "B"
+        }
+      ],
+      "field": "name",
+      "query": "z"
+    }
+  }
+]
